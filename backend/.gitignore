@@ -1,0 +1,6 @@
+# ── Backend .gitignore ────────────────────────────────────
+# Never commit secrets or local DB files
+.env
+node_modules/
+*.log
+dist/
